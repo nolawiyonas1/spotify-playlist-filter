@@ -1,0 +1,6 @@
+.env
+.tokens.json
+artists-in-playlist.txt
+artists-to-include.txt
+artist-decisions.md
+node_modules
